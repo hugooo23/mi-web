@@ -1,0 +1,138 @@
+body {
+    margin: 0; /* Elimina el espacio en blanco que los navegadores ponen por defecto en los bordes */
+    font-family: Arial; /* Define el tipo de letra para toda la web */
+    background-color: rgb(61, 56, 56); /* Color gris oscuro de fondo para toda la página */
+}
+
+/* Estilos del menú de navegación superior */
+nav {
+    background-color: #b22222; /* Color granate de fondo para la barra de menú */
+    padding: 10px; /* Espaciado interno para que los enlaces no toquen los bordes */
+}
+
+/* Estructura de la lista del menú */
+nav ul {
+    list-style: none; /* Quita los puntos/bolitas de la lista */
+    display: flex; /* Activa el modo flexible para poner los elementos en línea */
+    justify-content: center; /* Centra horizontalmente los elementos del menú */
+    margin: 0;
+    padding: 0;
+}
+
+/* Espacio entre cada opción del menú */
+nav li {
+    margin: 0 20px; /* Añade 20px de separación a izquierda y derecha de cada enlace */
+}
+
+/* Estilo de los enlaces del menú */
+nav a {
+    color: white; /* Texto en color blanco */
+    text-decoration: none; /* Quita el subrayado que tienen los enlaces por defecto */
+    font-weight: bold; /* Pone el texto en negrita */
+    font-size: 18px; /* Tamaño de la letra */
+}
+
+/* Imagen principal que aparece en el Inicio */
+.imagenpizzainicio img {
+    width: 100%; /* Hace que la imagen ocupe todo el ancho de la pantalla */
+    height: auto; /* Mantiene la proporción para que no se deforme al escalar */
+}
+
+/* Cajas de contenido (presentación y lista de pizzas) */
+.contenedor-presentacion, .platospopulares {
+    max-width: 1000px; /* Ancho máximo de la caja para que no se estire demasiado */
+    margin: 30px auto; /* 30px de separación arriba/abajo y 'auto' para centrar la caja */
+    background-color: rgb(0, 0, 0); /* Fondo negro para que resalte el contenido */
+    padding: 20px; /* Espacio entre el borde de la caja y el contenido de dentro */
+    border: 1px solid #ffffff; /* Borde blanco fino alrededor de la caja */
+    color: #ffffff; /* Color de texto blanco para todo lo que esté dentro */
+}
+
+/* Diseño de lado a lado (Foto y Texto) */
+.contenedor-presentacion {
+    display: flex; /* Activa flexbox para colocar la imagen a un lado y el texto al otro */
+    align-items: center; /* Alinea verticalmente el texto con el centro de la imagen */
+}
+
+/* Contenedor de la imagen en la sección de presentación */
+.presentacion-imagen {
+    flex: 1; /* Hace que la imagen ocupe el 50% del espacio disponible */
+}
+
+.presentacion-imagen img {
+    width: 100%; /* Ajusta la foto al ancho de su contenedor */
+}
+
+/* Contenedor del texto al lado de la imagen */
+.presentacion-texto {
+    flex: 1; /* Hace que el texto ocupe el otro 50% del espacio */
+    padding-left: 20px; /* Separa el texto de la imagen para que no estén pegados */
+}
+
+/* Cuadrícula para mostrar las pizzas de dos en dos */
+.grid-populares {
+    display: grid; /* Activa el modo rejilla */
+    grid-template-columns: 1fr 1fr; /* Crea dos columnas de tamaño idéntico */
+    gap: 20px; /* Espacio de separación entre las tarjetas de las pizzas */
+}
+
+/* Estilo de las fotos de las pizzas en la cuadrícula */
+.tarjeta-populares img {
+    width: 100%; /* La foto ocupa todo el ancho de su columna */
+    height: 200px; /* Altura fija para que todas las fotos midan lo mismo */
+    object-fit: cover; /* Recorta la imagen para que rellene el hueco sin estirarse ni aplastarse */
+}
+
+/* Espaciado del texto debajo de cada foto de pizza */
+.populares-pizza {
+    padding: 10px;
+}
+
+/* Estilos del pie de página (Footer) */
+.pie-pagina {
+    background-color: #b22222; /* Fondo granate igual que el menú superior */
+    color: white;              
+    padding: 40px 0 20px 0; /* Mucho espacio arriba para separar del contenido */
+    margin-top: 50px;          
+    border-top: 1px solid #333; /* Línea oscura muy sutil en la parte superior del footer */
+}
+
+/* Contenedor interno del footer */
+.footer-contenido {
+    max-width: 1000px;         
+    margin: 0 auto;            
+    display: flex; /* Pone las secciones (Contacto, Horario, etc.) una al lado de otra */
+    justify-content: space-around; /* Distribuye el espacio de forma equitativa entre secciones */
+    flex-wrap: wrap; /* Si la pantalla es pequeña (móvil), las secciones bajan una debajo de otra */
+    gap: 20px;
+}
+
+/* Cada columna individual del footer */
+.footer-seccion {
+    flex: 1;
+    min-width: 250px; /* Evita que las columnas se vuelvan demasiado estrechas */
+    padding: 10px;
+}
+
+/* Títulos dentro del footer */
+.footer-seccion h3 {
+    color: #000000; /* Títulos en negro para que contrasten con el fondo granate */
+    margin-bottom: 15px;
+}
+
+/* Párrafos del footer */
+.footer-seccion p {
+    font-size: 0.9rem; /* Letra un poco más pequeña que la normal */
+    color: #ccc; /* Gris claro para que no brille tanto como el blanco puro */
+    line-height: 1.6; /* Aumenta el espacio entre líneas de texto para leer mejor */
+}
+
+/* Línea final de copyright */
+.footer-copyright {
+    text-align: center; /* Centra el texto del copyright */
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #222; /* Línea de separación interna */
+    font-size: 0.8rem;
+    color: #000000;
+}
